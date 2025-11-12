@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About me</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background: #fff;
+    padding: 1em 2em;
+    border-bottom: 1px solid #eee;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  nav a.active,
+  nav a:hover {
+    color: #e91e63;
+    border-bottom: 2px solid #e91e63;
+  }
+  
+  .about {
+    padding: 4em 2em;
+  }
+  
+  .container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+  
+  .about-box {
+    flex: 1;
+    min-width: 250px;
+    margin: 1em;
+  }
+  
+  .profile-pic img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.download-btn {
+  text-align: center;
+  margin-top: 2em;
+}
+
+.btn-download {
+  display: inline-block;
+  background-color: #e91e63;
+  color: #fff;
+  padding: 0.75em 2em;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-download:hover {
+  background-color: #c2185b;
+}
+.nav-buttons {
+  text-align: center;
+  margin: 3em 0;
+}
+
+.nav-buttons .btn {
+  display: inline-block;
+  margin: 0 1em;
+  padding: 0.75em 2em;
+  background-color: #e91e63;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.nav-buttons .btn:hover {
+  background-color: #c2185b;
+}
+footer {
+  background: #f8f8f8;
+  text-align: center;
+  padding: 1.5em 1em;
+  border-top: 1px solid #ddd;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 3em;
+}
+
+footer .social-links {
+  margin-top: 0.5em;
+}
+
+footer .social-links a {
+  margin: 0 0.75em;
+  color: #e91e63;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer .social-links a:hover {
+  color: #c2185b;
+}
+
+    </style>
+</head>
+<body>
+     <header>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="Images/DavidOtieno (1).pdf" target="_blank">Resume</a></li>
+            <li><a href="edu.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+    
+      <section class="about">
+        <div class="container">
+          <div class="about-box">
+            <h3>Who am I ?</h3>
+            <p>A Web Designer / Developer<br>Located In Nairobi Kenya.</p>
+            <p>
+                Skilled IT specialist with experience in managing network systems, data security,
+                and troubleshooting technical issues. Strong knowledge of hardware and software installation and
+                maintenance. Demonstrated ability to improve system effciency and reduce downtime. Track record of leading
+                successful projects, enhancing client satisfaction, and improving overall operational performance.
+            </p>
+          </div>
+    
+          <div class="profile-pic">
+          <img src="Images/359850387_116774784811619_6017545907630078322_n.jpg" alt="profile" />
+          </div>
+    
+          <div class="about-box">
+            <h3>Personal Info</h3>
+            <p><strong>Phone no:</strong> +254115434076<br>
+               <strong>Email:</strong> remdavid46@gmail.com</p>
+          </div>
+    
+          <div class="about-box">
+            <h3>My Expertise</h3>
+            <p><strong>UI/UX Design.</strong><br>
+            </p>
+            <p><strong>Frontend developer</strong><br>Frontend developer, with knowledge in web development & design, I offer the best projects resulting in quality work.</p>
+            <p><strong>IT specialist</strong><br>Skilled IT specialist with experience in managing network systems, data security,
+                and troubleshooting technical issues. Strong knowledge of hardware and software installation and
+                maintenance. Demonstrated ability to improve system effciency and reduce downtime. Track record of leading
+                successful projects, enhancing client satisfaction, and improving overall operational performance.</p>
+                <p><strong>Information Scientist</strong></p>
+          </div>
+        </div>
+        <div class="download-btn">
+            <a href="Images/David Rem Otieno CV001.pdf" download class="btn-download">Download CV</a>
+          </div>
+      </section>
+      <div class="nav-buttons">
+        <a href="index.html" class="btn">← Previous</a>
+        <a href="edu.html" class="btn">Next →</a>
+      </div
+      <footer>
+        <p>&copy; 2025 remdavid46@gmail.com. All rights reserved.</p>
+        <div class="social-icons">
+          <a href="https://facebook.com/@remdave254" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://twitter.com/@Nature254000" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://wa.me/254115434076" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://instagram.com/@davejackson5134" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+      </footer>
+    
+</body>
+</html>
